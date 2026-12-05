@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ahmed 👋 | أهلاً، أنا أحمد
 
-<!--
-**ahmedmahmoud-eg/ahmedmahmoud-eg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I teach programming and AI to Egyptian students in Arabic, and I'm building my career as a backend engineer with .NET.
+أدرّس البرمجة والذكاء الاصطناعي بالعربي، وبشتغل على نفسي عشان أبقى مهندس Backend بـ .NET.
 
-Here are some ideas to get you started:
+## What I'm working on
+- **[Codi](https://codi-2ge-4dt.pages.dev)**: an Arabic e-learning platform with lessons, quizzes, homework and progress tracking for students and teachers.
+- **[Code Belbalady | كود بالبلدي](https://www.youtube.com/@codebelbalady)**: a YouTube and TikTok channel teaching programming without the complexity.
+- Learning: C#, ASP.NET Core, SQL Server, REST APIs, Git.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+C# · ASP.NET Core · SQL · JavaScript · Python · Git
+
+## Find me
+[YouTube](https://www.youtube.com/@codebelbalady) · [TikTok](https://www.tiktok.com/@codebelbalady) · [Codi](https://codi-2ge-4dt.pages.dev)
