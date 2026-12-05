@@ -12,4 +12,4 @@ I teach programming and AI to Egyptian students in Arabic, and I'm building my c
 C# · ASP.NET Core · SQL · JavaScript · Python · Git
 
 ## Find me
-[YouTube](https://www.youtube.com/@codebelbalady) · [TikTok](https://www.tiktok.com/@codebelbalady) · [Codi](https://codi-2ge-4dt.pages.dev)
+[YouTube](https://www.youtube.com/@codebelbalady) · [TikTok](https://www.tiktok.com/@codebelbalady) · [Facebook](https://www.facebook.com/people/Ahmed-Mhmoud/61584782201259/) · [Codi](https://codi-2ge-4dt.pages.dev)
